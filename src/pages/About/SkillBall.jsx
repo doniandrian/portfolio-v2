@@ -20,6 +20,7 @@ const Skills = () => {
     "HTML",
     "CSS",
     "Java",
+    "SpringBoot",
     "Flutter",
     "ReactJs",
     "NextJS",
